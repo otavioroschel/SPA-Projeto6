@@ -189,6 +189,18 @@ npm run build      -> build concluído (dist/)
 
 O arquivo foi inspecionado via Figma MCP (frames da Home e do detalhe) e os tokens de cor, tipografia, espaçamentos e composição foram aplicados. A comparação visual manual em navegador ainda precisa ser feita pelo aluno.
 
+## Capturas de tela
+
+Capturas reais da aplicação em execução (viewports de desktop e mobile):
+
+| Home — desktop | Home — mobile |
+|---|---|
+| ![Home em desktop](docs/screenshots/home-desktop.png) | ![Home em mobile](docs/screenshots/home-mobile.png) |
+
+| Detalhe do post | Rota 404 |
+|---|---|
+| ![Detalhe do post](docs/screenshots/post-detail.png) | ![Página 404](docs/screenshots/not-found.png) |
+
 ## Publicação
 
 A aplicação pode ser publicada como SPA estática:

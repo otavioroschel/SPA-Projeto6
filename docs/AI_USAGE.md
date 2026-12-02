@@ -67,6 +67,8 @@ Este documento registra o uso real do OpenCode no desenvolvimento do GitHub Blog
   - `npm run test` → **3 arquivos de teste, 14 testes aprovados** (`Home.test.tsx`, `Post.test.tsx`, `github.test.ts`).
   - `npm run build` → build de produção concluído em `dist/`.
   - `npm run preview` + requisição HTTP local → `HTTP 200`, título `GitHub Blog`, bundle servido corretamente.
+  - Verificação de renderização com Edge headless (`--dump-dom`) no build de produção: perfil real, texto “13 publicações”, 6 cards com links `/post/:number`, paginação “Página 1 de 3” e detalhe da issue `#13` com Markdown e link “Ver no GitHub”.
+  - Capturas reais geradas com Edge headless em `docs/screenshots/`: Home desktop (1440 × 1400), Home mobile (390 × 1100), detalhe (1440 × 1400) e 404 (1440 × 900).
   - Verificação real da API do GitHub:
     - repositório público com `has_issues: true`;
     - busca `repo:otavioroschel/SPA-Projeto6 is:issue` → `total_count = 13`, `incomplete_results = false`, 6 itens na primeira página;
@@ -98,8 +100,7 @@ Este documento registra o uso real do OpenCode no desenvolvimento do GitHub Blog
 ## Limitações e pendências
 
 - **Deploy:** não realizado. Depende de autenticação em Vercel/Netlify ou outro serviço externo. Instruções estão no README.
-- **Conferência visual manual:** não realizada em navegador pelo agente. Precisa ser feita pelo aluno em desktop e mobile.
-- **Capturas de tela:** não produzidas nesta execução.
+- **Conferência visual manual:** não realizada em navegador pelo agente. As capturas automáticas existem em `docs/screenshots/`, mas a comparação visual com o Figma precisa ser feita pelo aluno em desktop e mobile.
 - **Validação pessoal:** o aluno ainda precisa executar a aplicação, revisar o código e conseguir explicar as decisões técnicas.
 
 ## Validação final pelo aluno

@@ -48,7 +48,7 @@
 | 2026-12-01 | T-14 | README reescrito com stack, configuração, scripts, arquitetura, API, testes, acessibilidade, deploy e pendências; `docs/AI_USAGE.md` com evidências reais; este checklist atualizado. | este commit |
 | 2026-12-01 | T-15 | `npm run lint` → 0 problemas; `npm run typecheck` → sem erros; `npm run test` → 14 aprovados; `npm run build` → concluído; `npm run preview` → HTTP 200 com título `GitHub Blog`. Revisão manual em navegador segue pendente em T-11. | `6dfa94d` |
 | 2026-12-01 | T-16 | Commits semânticos criados (`e4cb939`, `57a7207`, `6dfa94d`); `git fetch --all --prune`; push `23ef608..6dfa94d` para `origin/main` concluído. Sem force push e sem PR. | `6dfa94d` |
-| 2026-12-01 | T-17 | Deploy não realizado: exige autenticação em Vercel/Netlify ou serviço equivalente, indisponível nesta execução. Instruções no README. Capturas de tela também pendentes. | — |
+| 2026-12-01 | T-17 | Capturas de tela reais produzidas em `docs/screenshots/` (Home desktop/mobile, detalhe e 404) com Edge headless. Deploy não realizado: exige autenticação em Vercel/Netlify ou serviço equivalente, indisponível nesta execução. Instruções no README. | este commit |
 
 ## Bloqueios e revisão humana
 
@@ -58,6 +58,5 @@
 
 ### Revisão humana pendente
 
-- **T-11 / fidelidade visual:** a interface foi construída a partir do contexto textual do Figma MCP. Falta comparar a aplicação renderizada com os frames em desktop e mobile.
-- **Capturas de tela:** produzir imagens da Home, busca, detalhe e visualização mobile para a entrega acadêmica.
+- **T-11 / fidelidade visual:** a interface foi construída a partir do contexto textual do Figma MCP. As capturas em `docs/screenshots/` mostram a aplicação renderizada, mas falta a comparação visual humana com os frames em desktop e mobile.
 - **Validação pessoal:** o aluno deve executar a aplicação, revisar o código e conseguir explicar as decisões técnicas na apresentação.
