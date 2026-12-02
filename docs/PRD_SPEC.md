@@ -102,22 +102,24 @@ Seguir a organização das páginas, hierarquia, cores, tipografia, espaçamento
 
 ## 10. Critérios de aceite global
 
-- [ ] Projeto inicia, navega e compila sem erros.
-- [ ] Perfil do GitHub é real e mostra os campos obrigatórios.
-- [ ] Repositório público contém pelo menos 10 issues originais.
-- [ ] Lista de posts aparece sem termo de pesquisa.
-- [ ] Busca usa a Search API e permite resultado vazio.
-- [ ] Debounce evita requisições excessivas.
-- [ ] Paginação real permite mudar de página.
-- [ ] Cards exibem título, data relativa, resumo e comentários.
-- [ ] Cada card abre `/post/:number`, inclusive em acesso direto.
-- [ ] Detalhe apresenta cabeçalho, link externo, retorno e Markdown completo.
-- [ ] Loading, erro, 404, rate limit e retry são tratados.
-- [ ] Interface segue o Figma e funciona em celular e desktop.
-- [ ] Componentes, Props, Hooks, efeitos e TypeScript estão organizados.
-- [ ] PRD_SPEC, TECH_SPEC, TASKS_SPEC, AGENTS, AI_USAGE e README estão no GitHub.
-- [ ] Há testes/evidências e histórico de commits.
-- [ ] Aplicação está publicada e pode ser demonstrada.
+> Status verificado em 2026-12-01. Itens que dependem de conferência humana ou de conta externa permanecem desmarcados.
+
+- [x] Projeto inicia, navega e compila sem erros.
+- [x] Perfil do GitHub é real e mostra os campos obrigatórios.
+- [x] Repositório público contém pelo menos 10 issues originais (13 issues).
+- [x] Lista de posts aparece sem termo de pesquisa.
+- [x] Busca usa a Search API e permite resultado vazio.
+- [x] Debounce evita requisições excessivas (500 ms).
+- [x] Paginação real permite mudar de página (`page`/`per_page=6`).
+- [x] Cards exibem título, data relativa, resumo e comentários.
+- [x] Cada card abre `/post/:number`, inclusive em acesso direto.
+- [x] Detalhe apresenta cabeçalho, link externo, retorno e Markdown completo.
+- [x] Loading, erro, 404, rate limit e retry são tratados.
+- [ ] Interface segue o Figma e funciona em celular e desktop — implementada, mas a comparação visual manual está pendente.
+- [x] Componentes, Props, Hooks, efeitos e TypeScript estão organizados.
+- [x] PRD_SPEC, TECH_SPEC, TASKS_SPEC, AGENTS, AI_USAGE e README estão no GitHub.
+- [x] Há testes/evidências e histórico de commits.
+- [ ] Aplicação está publicada e pode ser demonstrada — deploy bloqueado por autenticação externa.
 
 ## 11. Entrega acadêmica
 
