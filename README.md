@@ -191,7 +191,7 @@ O arquivo foi inspecionado via Figma MCP (frames da Home e do detalhe) e os toke
 
 ## Capturas de tela
 
-Capturas reais da aplicação em execução (viewports de desktop e mobile):
+Capturas reais geradas a partir do build de produção (`npm run preview`) em 01/12/2026, usando Edge headless, com dados reais da API e a capa oficial do Figma:
 
 | Home — desktop | Home — mobile |
 |---|---|
@@ -231,6 +231,5 @@ O deploy não foi realizado nesta execução por depender de autenticação em u
 ## Pendências
 
 - Deploy público (Vercel/Netlify) e documentação do link.
-- Conferência visual manual da Home e do detalhe em desktop e mobile.
-- Capturas de tela para a entrega acadêmica.
+- Conferência visual manual da Home e do detalhe em desktop e mobile (as capturas em `docs/screenshots/` já estão versionadas).
 - Validação pessoal do aluno sobre o código e a apresentação.
