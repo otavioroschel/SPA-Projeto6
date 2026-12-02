@@ -206,11 +206,13 @@ Capturas reais geradas a partir do build de produção (`npm run preview`) em 01
 A aplicação pode ser publicada como SPA estática:
 
 1. Importe o repositório na Vercel ou Netlify.
-2. Configure as variáveis de ambiente de build:
+2. Configuração de build já versionada no projeto: `vercel.json` (Vercel) e `netlify.toml` + `public/_redirects` (Netlify) definem build `npm run build`, saída `dist` e o fallback de SPA para `index.html`.
+3. Configure as variáveis de ambiente de build:
    - `VITE_GITHUB_USERNAME=otavioroschel`
    - `VITE_GITHUB_REPO=SPA-Projeto6`
-3. Configure o fallback de rotas para `index.html` (necessário para abrir `/post/:number` diretamente).
-4. Execute o build com `npm run build`.
+4. Faça o deploy (ou um novo deploy, se o projeto já foi importado) para que a configuração de rotas passe a valer.
+
+O fallback de rotas é obrigatório: sem ele, abrir `/post/:number` diretamente retorna 404 do host, porque o servidor não conhece a rota do React Router.
 
 O deploy não foi realizado nesta execução por depender de autenticação em uma conta externa.
 
