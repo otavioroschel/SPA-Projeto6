@@ -187,7 +187,7 @@ npm run build      -> build concluído (dist/)
 
 [GitHub Blog — Figma Community](https://www.figma.com/design/Mgzx7pOX418YYYyycP4ph5/GitHub-Blog--Community---Copy---Copy-?node-id=0-1&p=f&t=rS8HKOqtwioCD8ZD-0)
 
-O arquivo foi inspecionado via Figma MCP (frames da Home e do detalhe) e os tokens de cor, tipografia, espaçamentos e composição foram aplicados. A comparação visual manual em navegador ainda precisa ser feita pelo aluno.
+O arquivo foi inspecionado via Figma MCP (frames da Home e do detalhe) e os tokens de cor, tipografia, espaçamentos e composição foram aplicados. A capa da Home usa o export oficial do nó **Cover** (`401:609`, 1440 × 296) do Figma, salvo em `src/assets/cover.png`. A comparação visual manual em navegador ainda precisa ser feita pelo aluno.
 
 ## Capturas de tela
 

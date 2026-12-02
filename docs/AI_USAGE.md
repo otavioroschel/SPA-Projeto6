@@ -23,19 +23,23 @@ Este documento registra o uso real do OpenCode no desenvolvimento do GitHub Blog
 
 - **Ferramenta:** Figma MCP (`https://mcp.figma.com/mcp`), conectado na sessão.
 - **Arquivo consultado:** [GitHub Blog — Community](https://www.figma.com/design/Mgzx7pOX418YYYyycP4ph5/GitHub-Blog--Community---Copy---Copy-?node-id=0-1&p=f&t=rS8HKOqtwioCD8ZD-0)
-- **Chamadas realizadas:** aproximadamente 8 chamadas, dentro do teto conservador de 15:
+- **Chamadas realizadas:** aproximadamente 11 chamadas, dentro do teto conservador de 15:
   1. `create_session` para o arquivo;
   2. `get_metadata` do nó `0:1` (estrutura geral);
   3. `get_metadata` do frame da Home (`2:1550`);
   4. `get_metadata` do nó `2352:197` (componentes);
   5. `get_design_context` da Home (com screenshot);
   6. repetição de `get_design_context` da Home com `excludeScreenshot: true`;
-  7. e 8. `get_design_context` da Home e do detalhe (`405:574`).
+  7. e 8. `get_design_context` da Home e do detalhe (`405:574`);
+  9. nova `create_session` para extrair os assets da capa;
+  10. `get_metadata` do frame da Home (`2:1550`) para localizar o nó `Cover` (`401:609`) e o `Logo` (`406:119`);
+  11. `download_assets` do nó `401:609`, retornando o export PNG 1440 × 296 e três SVGs (dois brilhos e o ícone de terminal).
 - **Informações extraídas:**
   - Cores: fundo `#071422`; superfície/cabeçalho e cartões `#0b1b2b`; card de post `#112131`; texto forte `#e7edf4`; corpo `#afc2d4`; seção `#c4d4e3`; muted `#7b96b2`; borda `#1c2f41`; azul de destaque `#3294f8`; fundo do input `#040f1a`.
   - Tipografia: **Nunito** (Regular/Bold); blocos de código em **Fira Code**.
   - Estrutura: capa com logo central "GITHUB BLOG" e ícone de terminal; card de perfil com avatar de 148 px, nome, bio, linha de informações e link "github"; busca com 50 px de altura; grid de 2 colunas com cards de 416 × 260 px; detalhe com card de informações e conteúdo Markdown de 864 px de largura.
   - Espaçamentos e raios: card de 10 px, input de 6 px, avatar de 8 px.
+  - Capa: export oficial do nó `Cover` (`401:609`) em 1440 × 296, usado em `src/assets/cover.png`; o logo original é o ícone `terminal-solid` (45 × 40) com o texto “GITHUB BLOG”.
 - **Limitações:** o agente não consegue interpretar imagens, portanto a inspeção foi baseada no contexto textual/estrutural retornado pelo MCP. A comparação visual final em navegador continua **pendente de conferência humana**.
 - **Verificação do aluno:** Pendente de conferência humana.
 
@@ -93,8 +97,8 @@ Este documento registra o uso real do OpenCode no desenvolvimento do GitHub Blog
 ## Uso do Figma MCP — resumo
 
 - **Arquivo consultado:** link oficial acima.
-- **Chamadas realizadas:** aproximadamente 8, dentro do orçamento.
-- **Informações extraídas:** estrutura da Home e do detalhe, tokens de cor, tipografia, espaçamentos, grid e componentes.
+- **Chamadas realizadas:** aproximadamente 11, dentro do orçamento.
+- **Informações extraídas:** estrutura da Home e do detalhe, tokens de cor, tipografia, espaçamentos, grid, componentes e o export oficial da capa.
 - **Limitações:** leitura baseada em contexto textual, sem interpretação de imagens; fidelidade visual não declarada como validada.
 
 ## Limitações e pendências

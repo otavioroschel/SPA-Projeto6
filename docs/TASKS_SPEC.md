@@ -49,6 +49,7 @@
 | 2026-12-01 | T-15 | `npm run lint` → 0 problemas; `npm run typecheck` → sem erros; `npm run test` → 14 aprovados; `npm run build` → concluído; `npm run preview` → HTTP 200 com título `GitHub Blog`. Revisão manual em navegador segue pendente em T-11. | `6dfa94d` |
 | 2026-12-01 | T-16 | Commits semânticos criados (`e4cb939`, `57a7207`, `6dfa94d`); `git fetch --all --prune`; push `23ef608..6dfa94d` para `origin/main` concluído. Sem force push e sem PR. | `6dfa94d` |
 | 2026-12-01 | T-17 | Capturas de tela reais produzidas em `docs/screenshots/` (Home desktop/mobile, detalhe e 404) com Edge headless. Deploy não realizado: exige autenticação em Vercel/Netlify ou serviço equivalente, indisponível nesta execução. Instruções no README. | este commit |
+| 2026-12-01 | T-11 (ajuste) | Capa da Home substituída pelo export oficial do Figma (nó `401:609`, 1440 × 296) em `src/assets/cover.png`, com link acessível sobre o logo. Screenshots regeneradas e build/testes revalidados. | este commit |
 
 ## Bloqueios e revisão humana
 
